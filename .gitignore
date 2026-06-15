@@ -1,0 +1,14 @@
+﻿# Ignore dependencies
+node_modules/
+# Ignore build outputs
+dist/
+build/
+# Env files
+.env
+.env.local
+# OS files
+.DS_Store
+# IDE folders
+.vscode/
+# npm lockfile when using pnpm
+package-lock.json
